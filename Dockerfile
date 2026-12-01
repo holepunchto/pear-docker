@@ -18,7 +18,7 @@ ARG PEAR_CACHEBUST=1
 # Do not run Pear during the build. Its sidecar state is tied to the build
 # filesystem.
 RUN curl -fsSL https://install.pears.com/pear.sh | sh
-
+RUN pear -v
 WORKDIR /workspace
 
 CMD ["bash"]
