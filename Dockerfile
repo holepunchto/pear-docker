@@ -6,6 +6,8 @@ ENV PATH=/root/.local/bin:$PATH
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates \
     curl \
+    libatomic1 \
+    libstdc++6 \
     && rm -rf /var/lib/apt/lists/*
 
 # Bump PEAR_CACHEBUST (e.g. --build-arg PEAR_CACHEBUST=$(date +%s)) to
